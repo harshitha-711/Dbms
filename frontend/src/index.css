@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #f4efe6;
+    --surface: #fcfaf5;
+    --surface-muted: #eee6d7;
+    --border: #dfd5c2;
+    --border-strong: #c8baa0;
+    --ink: #1c1814;
+    --ink-muted: #695f53;
+    --ink-soft: #94897b;
+    --rail: #171310;
+    --rail-hover: #26201b;
+    --accent: #a63f20;
+    --accent-hover: #893218;
+    --brass: #9a7228;
+    --sage: #275e3f;
+    --ochre: #9c6214;
+    --crimson: #982f28;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.015em;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.ledger-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.ticket-edge {
+  background-image: radial-gradient(circle at 8px 0, var(--canvas) 5px, transparent 5.5px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d0c4af;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b3a48b;
+}

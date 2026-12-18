@@ -1,0 +1,16 @@
+{
+  "name": "hearth-and-table-rms",
+  "version": "1.0.0",
+  "description": "Restaurant Management System with 3NF SQL Database, Node.js REST API, and React Frontend",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev:backend": "node --watch backend/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed:reset": "node backend/resetDb.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
